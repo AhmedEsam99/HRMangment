@@ -1,0 +1,31 @@
+﻿Row,Name,DepartmentName,PositionName,CompanyName,DepartmentId,PositionId,CompanyId
+6,"Jalaluldheen Tharakkal","","فندق الجوهرة","",,,
+7,"محمد مصطفى يوسف","","فندق الجيمي","مؤسسة اجواء",,,
+132,"MOHAMED SAID","Engineering","","فندق اريانا",2bbb8128-ed07-4719-aee7-836f22d7a38e,,b0142c58-396b-48ee-a49a-e52bf02af467
+133,"MAHMOUD FAWZY MOHAMED","F&B","CHEF","",5cd10b30-e8d0-42a7-a081-c438a073fadd,685948f0-4798-420d-bdbf-a77c16177951,
+135,"Hossam Hassan","ACCOUNTING","","مركز البريمي للتجارة",ea429843-7fe9-42b0-a5a3-97c0bc0c32d2,,671c012c-4d9c-48f8-bdd9-6726063a7610
+162,"HESHAM MOHAMED","Engineering","","Aryan Hotel",2bbb8128-ed07-4719-aee7-836f22d7a38e,,4cf993d7-f936-47c6-90e6-a42bf64c0b91
+165,"YU YU HLAING","MR.YAQOOB HOUSE MAID","","",879c6347-7987-4c86-9821-cadee15d1a3f,,
+166,"ARZEL CADIZ","Room Attendant","Room Attendant","",82912045-eaa1-428f-b67b-a43056fa63f9,a26aab26-9239-4a5b-a5d6-9b48805da578,
+167,"SODIQ BABATIDE","Room Attendant","Room Attendant","",82912045-eaa1-428f-b67b-a43056fa63f9,a26aab26-9239-4a5b-a5d6-9b48805da578,
+172,"AHMED MAHMOUD","ACCOUNTING","","مشاريع محمد بن يعقوب",ea429843-7fe9-42b0-a5a3-97c0bc0c32d2,,abbf6e73-da33-43a6-a7c2-a642c97bc174
+175,"SAYED BELAL","Engineering","","مركز وافي",2bbb8128-ed07-4719-aee7-836f22d7a38e,,d8d6ad9b-e098-49eb-bac9-c6ba5509620a
+176,"MUJIBULLAH ANSARI","Engineering","","مركز وافي",2bbb8128-ed07-4719-aee7-836f22d7a38e,,d8d6ad9b-e098-49eb-bac9-c6ba5509620a
+181,"JOSPHAT MWANGI","F&B","Waiter","",5cd10b30-e8d0-42a7-a081-c438a073fadd,db46fdee-16d8-4472-98ed-0710097ec47f,
+182,"ERICK OCHWANGI","F&B","Waiter","",5cd10b30-e8d0-42a7-a081-c438a073fadd,db46fdee-16d8-4472-98ed-0710097ec47f,
+183,"KLEIN IRUNGU","F&B","Waiter","",5cd10b30-e8d0-42a7-a081-c438a073fadd,db46fdee-16d8-4472-98ed-0710097ec47f,
+188,"KHAMIS FARES HAMED","F&B","steward","",5cd10b30-e8d0-42a7-a081-c438a073fadd,01af3c3b-90fa-49aa-a445-d804833cfeb1,
+201,"BINTA BAH","Front Officer","","",662c8d08-dd30-4966-a65c-6056681d8c12,,
+3353,"سوهان لال رورا","Front Officer","سائق","",662c8d08-dd30-4966-a65c-6056681d8c12,e7e9f25b-d778-4376-95ba-ffd0f0545124,
+3354,"سيكهجيت سينج","Front Officer","سائق","",662c8d08-dd30-4966-a65c-6056681d8c12,e7e9f25b-d778-4376-95ba-ffd0f0545124,
+3355,"كولبير سينج","Front Officer","حداد","",662c8d08-dd30-4966-a65c-6056681d8c12,081e3e38-76bc-4252-9ccc-ff8df27287f8,
+3356,"جسوانت سينغ","Front Officer","سائق","",662c8d08-dd30-4966-a65c-6056681d8c12,e7e9f25b-d778-4376-95ba-ffd0f0545124,
+3357,"اقبال محمد","Front Officer","نجار","",662c8d08-dd30-4966-a65c-6056681d8c12,22c5bb8d-2728-40a4-8fe7-420172307721,
+3358,"جسبير سينغ","Front Officer","نجار","",662c8d08-dd30-4966-a65c-6056681d8c12,22c5bb8d-2728-40a4-8fe7-420172307721,
+3359,"بالكار سينغ(ميسن)","Front Officer","عامل / مساعد","",662c8d08-dd30-4966-a65c-6056681d8c12,ea8fc40c-028e-4eab-8f70-be43b89bd036,
+3360,"رافندر كومار","Front Officer","كهربائي","",662c8d08-dd30-4966-a65c-6056681d8c12,04c3ce4e-39ae-43a4-8b22-de9dad61f32e,
+3361,"سيوة سينغ","Front Officer","حداد","",662c8d08-dd30-4966-a65c-6056681d8c12,081e3e38-76bc-4252-9ccc-ff8df27287f8,
+3362,"جوربريت شامن لال","Front Officer","حداد","",662c8d08-dd30-4966-a65c-6056681d8c12,081e3e38-76bc-4252-9ccc-ff8df27287f8,
+3363,"كلديب سينغ","Front Officer","سباك","",662c8d08-dd30-4966-a65c-6056681d8c12,7f2abe83-f022-469c-8b70-20b8c89a51f7,
+3364,"بلبير سينغ","Front Officer","حداد","",662c8d08-dd30-4966-a65c-6056681d8c12,081e3e38-76bc-4252-9ccc-ff8df27287f8,
+3365,"جايمال سينغ","Front Officer","ميسن","",662c8d08-dd30-4966-a65c-6056681d8c12,ff9543d6-6c28-4d67-b687-a0ea526dd724,
